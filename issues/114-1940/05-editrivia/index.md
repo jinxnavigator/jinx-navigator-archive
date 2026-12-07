@@ -1,0 +1,35 @@
+---
+title: "Editrivia"
+issue: 114
+jinx_year: 1940
+article_number: 5
+article_id: 788
+jinx_author: "Theo Annemann"
+original_url: "https://jinxnavigator.com/jinx-articles/jinx-issue-114-id-788/"
+published: "2026-01-17"
+tags: 
+  - "editorial"
+  - "editrivia"
+---
+
+The Jinx - Issue of October 12, 1940 We're going home in the spring. For thirteen years we've existed in New York City, the last five at the same address. Our Waverly, N.Y. spot for mail was kept, since that first advertisement in The Sphinx about fifteen years ago, because it was easily remembered and also because we sort of expected to return there one day. Countless times we've explained why we were living 200 miles from the mail deposit box. Countless times we'll probably wish we were back among our friends to "talk tricks" "do tricks" and ask "Who's in town ?" It's a little place, as places go in that territory. Our 66 acres of woods and flatlands look mighty small, neighbor, (I can't say "pardner" until I get west of the Mississippi) beside the next hill and lowland site which takes in "roughly" 350 acres. However, we like our "plot" and intend making the place a "Do Come In" haven for anyone who wants to talk tricks and discuss the betterment of magic.
+
+The Jinx (and/or The Sphinx) won't suffer. N.Y.C. is but six hours away by choo- choo cards. We'll go 'to town' once in a while to see the Dante show, which will probably be available. The magic boys we've been away from for so long can drive in for a fried chicken (raised and plucked between Jinx issues) orgy and, at last, a siesta sort of mystical melange that conditions have kept me from really enjoying for too long a time --- to end a lousily written tho happily phrased sentence. To Jinx readers I can but ask, "Come up and watch the grass grow." The dream of the future must end for the moment (until spring ! Tra-la ! Ed.).
+
+The Dante show stays at the N.Y. Morosco until Oct. 20, at least. From there it is said that another theatre will house the production which has upset tradition in magic by playing Broadway on a "stay here" basis. It looks like a continuous run until and through the Xmas season, but do not take our word for it and plan that far ahead. We speak only for the deadline mentioned. See it NOW if you are within magically inclined distance.
+
+Lest we forget the master publicist who made his name and "magic" synonymous, this coming Hallowe'en (Oct. 31, 1940) is a good time to perpetuate his memory by writing up an article about our Art for YOUR local paper. Sell the story by first telling the reporter or editor (the latter is the best person to first approach) that it is Houdini's death anniversary. Tell him next about Houdini's fight against frauds and fakers in the realm of Spiritualism. Give him an instance of Houdini's prowess and sagacity. Take it from any one of Houdini's biographies now available --- or use your imagination. THEN tell the listener that you are giving a local show (or benefit) on that night at which time you'll try to duplicate a certain Houdini feat. Or, if not giving a public performance, say that you will be holding a "house" meeting (or seance) in honor of his memory. Invite the paper's feature writer to attend. Talk Houdini, make yourself appear as an authority on Houdini, lie like a beggar if you are cornered, and the local writeup will put you in a good light, I promise. This won't work on the big city dailies, but the 25,000 and less circulation papers will "go to town" on the "angle" IF-IF-IF you don't talk about what you do, but harp, harp and harp on the Houdini legends. You'll be mentioned aplenty as "the source" as long as you boost Houdini.
+
+All of that last barrage came from reading the GENII (Oct. 1940) frontispiece subtitle, to wit; "Houdini said, "When I pass on I would rather have one line in the Press than a $100 wreath." He'll be happy, despite the fact that you've used his name to get YOURS in print. He used to do the same thing."
+
+Trick of the month : (caption and the words to follow swiped from Genii) the offering by Jack Vosburgh in Jinx #108. --- We're sorry for latecomers because that issue went out of print within two weeks. However, Jack is putting out two booklets of more than modern ideas. Jack Vosburgh is a contributor from Sayre, Pennsylvania. He is not to be confused with L. Vosburgh Lyons, a New York City "regular" for many Jinx issues past. We'll have to locate a spiritualistic type of person who is doing a good business --- a happy medium --- and thus learn a way to make these names mean different people to you in the future --- always hoping that we get further contributions.
+
+THE Frank Lane advertised in the Oct. Genii with a postscript saying "My reply to Annemann is in November Funny Talk." What an ingenious way to try and sell copies ! As for the way Back Bay humorist's desire to see what sort of "sagacious crevice" (that's Lane vs. Boston for "wise crack") we might make in rebuttal, it's no go. Frank and his paper can go down the sighway of life without further comment from us, we hope. (And so do I ! Ed.) --- LIFE magazine for Oct. 14 had a nice series of pics about Dante, also the recent New England Magic Convention, Al Baker winning the most space. No exposing. --- Clayt Rawson's The Headless Lady novel is selling well but he is mystified by exhibitions of the illusion. "Onana," says one performer, "raise your right hand." She does. HOW DOES SHE HEAR ?
+
+In Jinx #107 the Editrivia belonged to William Larsen. He graciously helped out on this page during our vacation. We promised when requesting aid from those parties who so assisted us, that we'd never comment upon what might be written. Lew Dick, 42-60 Bowne St., Flushing, N.Y., writes "--- after listing all the magic clubs in Los Angeles --- L.A. magicians read that New York has but one magic club and weep tears for their Eastern brethren who are thus deprived of so much of life's riches." What Mr. Dick, a plenty high officer (past and present) in his domain, wants to know is "Which one did Larsen forget; the Society of American Magicians or the Knights of Magic ?"
+
+The N.Y. Parent Assembly of the S.A.M. is not too happy these days because of leaving the Hotel McAlpin for the Barbizon-Plaza. True, the new stage conditions are better for amateurs who blossom out at the sight of a raised platform with theatrical accoutrements less their objects d'art. But the real gripe comes from the hobbyists who don't perform, care little about the business meeting part, wait for the trick session, and then bask in a round of good fellowship in a nearby restaurant for a nite cap and/or snack. The new place has NO restaurant of a mind, to date, to let the S.A.M. crowd let down their hair. Something tells us that they shouldn't have flown in and against tradition. Not if the powers that be want to keep their subjects happy and trickontented.
+
+When you feel very "cocky" remember the magician's wife who said, "I wish you'd get a regular job. I'm sick of rabbit stew."
+
+![](https://jinxnavigator.com/images/thejinx/theosig.jpg)

@@ -1,0 +1,41 @@
+---
+title: "Editrivia"
+issue: 84
+jinx_year: 1940
+article_number: 4
+article_id: 638
+jinx_author: "Theo Annemann"
+original_url: "https://jinxnavigator.com/jinx-articles/jinx-issue-84-id-638/"
+published: "2026-01-20"
+tags: 
+  - "editorial"
+  - "editrivia"
+---
+
+The occurrence for which eastern states magi had sort of given up expecting is now practically existent. **Joseph H. Fries, M.D.**, the rope genius who never (well, hardly ever!) was seen with the same feminine armful twice has succumbed to the charms of **Miss Marilyn Wetstone**, of Brooklyn, N.Y., and soon will discover a "knot" which can't be vanished by a pass. **Abril Lamarque** sent a wire reading, "_Confucius say - Magician who fool around with neat trick - often marry her._" We sent an inter-office memo to **Humdrum the Mystic** about this, and that practically erstwhile purveyor of pseudo wisdom shot back with "_Man who marry Wetstone sure to find nose on grindstone. Amen._"
+
+Before us is a program dated November 11, 1923. The program is **Thurston's**. Scene: _Stone Opera House, Binghamton, N.Y._ Nearing the age of 17 is one **Annemann** and one **Charley Heath**, braving the night on a 40 mile drive from Waverly in a two seater Necco wafer bodied Ford roadster. Side curtains help (?) to keep out the rain while magic is discussed. Eons of time later we were seated somewhere in the balcony. Came the Master. Came **Fernanda**. Came **George White**. Came the water fountains. Came more rain on the road home. The half way milestone saw the gooseneck solved by Charley who was by trade a mechanical engineer. He looked at it simple. Something holds her up. The trick is in the hoop passing. By the time I dropped him off, the wet and torn program (his - NOT MINE) had the Topsy-Turvy girl figured out in a way that it's never been done. Charley had it with one girl. It was several years before I found out the twin angle that the Master really had used. Night of nights.
+
+Time marches on. I treasure today 14 letters from **Thurston** telling me in one kind way or another that my name would be kept on file for the job of assistant. In New York, later on, he offered me a job as secretary, for, as he said, _you've certainly been trying to get on the show for a long time._ But I couldn't take shorthand. I meet **Hilliard**. I know **Thurston**, it seems, awfully well through him. I meet Thurston again. I meet **Gibson**, ghost writer to the greats of magic. I learn to know Thurston even more through him. Elixir of a magical life.
+
+It wasn't the hardening of Thurston's arteries that braked to a stop the longest and most consistent of careers of our art. It was the same affliction applied to the type of magic which depended upon trap doors, myriads of boxes and tons of apparatus, and dozens of assistants. Newer and larger theatres took the places of the old ones. No more wooden stages with traps "shored up" from one season to another. Concrete now. Paramount took on the Master for a run and in Brooklyn the contract, calling for three traps, necessitated the dismantling of a radio broadcasting station beneath plus a breaking through of a pretty tough stage floor. No return date. The era of such stage illusions had gone.
+
+**Death** marches in. **Hilliard**, **Thurston**. The mansion sold for debts. The gold mine turning from a possible yellow to dirt overnight. The gold had been coming for years from Thurston, not to. _Jane_ and the last Mrs. Thurston, one of the last pair of twins, to Charley Heath and myself ironically, at odds. Magi to whom he wouldn't have bowed on the street claiming his mantle. **Rajah (Mountebank) Raboid** talking high, wide, but not handsome, to the press. **Will Rock** buying a few of the illusions and then "going to town" on his billing as "_Thurston's Miracles_" but not by a damned sight going anywhere near the pace set by the Master. **Tom Worthington III** doing an admirable job of collecting **Thurtson** data, trinkets, and whatever he can assemble to make up a history of the man he admired and loved.
+
+Sunday last, March 10th, **Walter Gibson** and I motored to _Whitestone Landing, L.I., N.Y._ We only had to ask one person. He knew of Thurston and knew of **George White**. George had been with the Master from the year of 1899 until his demise. As a newsboy George was picked for a bit of helping by Thurston who then did only a card manipulation (did you ever hear of the front and back hand palm?) routine and a duck production. George carried the duck.
+
+George is over 50 now. He's a legend among Thurston lore. The Master couldn't have given a show without George. He couldn't have lived at home without George, who was houseboy and eventually houseman. Today George works for a lumber company in the town where he serviced the Master for so long. The mansion, that 17 room house which looks out into the bay is drab and dreary. The local bank owns it. Across the street nearest, where **Alexander Herrmann** owned a majestic plot of bay front with his yacht anchored in sight of his bedroom window is now a row of "find me if you can" twenty-five foot front same blueprint dwellings.
+
+George had ten or twelve of the illusions from what daughter Jane took for a possible road show and from what Will Rock bought for his effort. He kept them out in the back of the lumber yard when the storage house did what they always do when bills aren't paid. He's more philosophical, or fatalistic, than we had expected to find him. Not bitter or disillusioned at his lot today, the fellow was almost too genial in his talk about the show, its greatness, its faultiness, and its shortcomings, for were I to look back over 40 years of magic with a man who grew from "one" in variety houses to the stature that the Master finally took on, I'd probably be beating my head against the wall in anguished memory.
+
+He had looked too many times at those old familiar crates holding too familiar illusions that you and I, dear reader, see pictured in the catalogues and moon over. Probably no man living had ever helped set and work and strike the _Maskelyne levitation_ first used in this country by **Kellar** more than he. And it must be remembered, when thinking of that particular illusion, that it was the most complicated of them all, while still being the most perfect in operation. George was with the show on that memorable tour of Kellar's when Thurston was proclaimed successor, come last curtain time at Ford's theatre in Baltimore. And he was still on tap at Thurston's last curtain.
+
+We sat in a little iron stove heated office last Sunday. Walter and I were talking hard and the Master's assistant and very closest friend for 40 years assented at times, added a word at other moments, and with that philosophical (or fatalistic?) chuckle said that the show was going to "pot" at the last, anyway. As he put it, Thurston was getting old and tired, the pace was slackening, the candle wasn't worth the flame.
+
+George stays on among the surroundings that are familiar from the beginning. To him Thurston was "the boss". Back-stagers called him "the wiz", **Dorny** knew him well and affectionately as "the governor", and Hilliard mentioned him to me several times as "HE". No doubt many others had and have their own significant ways of mentioning a friend of magic whose labor for an Art will take some effort to surpass --- I always thought of him as I did on that rainy trip home in 1923 - "the Master".
+
+P.S. By the way - George watched those crates of illusions and show material get in a bad way. The week before Walter and I went out to look the place over, George got up one morning, put the stuff in a big pile, and burned them up. _Sic transit gloria magic._
+
+The idea of having a daily Jinx was in our head long before the sheet turned into a weekly. Those who have read **Addison's Spectator** will at once see how I wished to operate it. It should be a single sheet printed on both sides in the regular Jinx format and retail at $1 per month for the 25 or 26 issues which would amount to 50 or 52 pages of tricks, hints, data, news, etc. on the order of **Max Holden's** _Trouping Around in Magic_ column. However, issue 85 will settle the talk about a daily Jinx.
+
+![](https://jinxnavigator.com/images/thejinx/theosig.jpg)

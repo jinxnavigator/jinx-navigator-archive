@@ -1,0 +1,15 @@
+---
+title: "The Devil's Die Secret"
+issue: 105
+jinx_year: 1940
+article_number: 4
+article_id: 740
+jinx_author: "Paul Rosini"
+original_url: "https://jinxnavigator.com/jinx-articles/jinx-issue-105-id-740/"
+published: "2026-01-17"
+tags: 
+  - "impromptu"
+  - "mentalism"
+---
+
+One of the cleverest single die and cup effects I've ever seen was shown to me by a gambler several years ago. The secret of this truly impossible trick has been closely guarded. It is impromptu and uses only one die and a regular dice cup or a paper cup. The onlooker shakes the die in the cup and then turns the mouth of the cup downward upon the table. The seer takes hold of the cup without lifting it, shakes it a bit back and forth upon the table, and then announces the top number on the cube. He lifts the cover. He's right ! As shown to me, my sharpshooting friend did the stunt on a billiard table covered with the regular green baize cloth. It is applicable, though, on almost any smooth surface. First you have the person shake the die and throw it a couple of times. During this time you wet your right second finger tip without being stingy with the spittle. On his last throw pick up the die and drop it in the cup. Your finger tip leaves its wetness upon a known side. The cup is given the person for the shake finished by turning its mouth downward quickly. Take hold of the inverted cup and slide it feelingly back and forth on the table a bit. Feign attentiveness but keep your head at an angle which will allow you to see the thin mark of wetness which shows up when the known side of the die is against the table. If the streak doesn't show on the first move, give the cup a quick and jerky shake to change it. 7 Continue this until the streak shows. Your known side subtracted from 7 tells you the number on the top side. And that was how and why a great many dollars changed hands. When using the paper cups I have added a very cute angle for a repeat. The performer has about five of the cups nested. He brings them out with a die, uses a cup for the first stunt and then drops and accidentally steps on it, or proceeds to repeat while someone is looking at the first cup. This time the effect works quickly and precisely with no shaking and no evident trickery or attempt at it. He holds the cup and, turning his head asks the spectator to put the die underneath with any number uppermost. This is a strictly a subterfuge and there can be no one behind the performer at the moment. Beforehand, a one inch square has been cut out of this cup against its lip. When the cup is inverted, this opening is kept on the performer's side. He tips the farther edge so that the die may be placed underneath while his head is turned. Then he slides the cup a trifle on the table, and, glancing through the hole is able to name the top number and lift the cup for verification by the others. It is such a barefaced manoeuvre it always gets by. Remember that they have been fooled by the first, and legitimate version.
